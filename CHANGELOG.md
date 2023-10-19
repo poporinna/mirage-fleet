@@ -2,3 +2,4 @@
 
 - 2023-10-16: add tests for the allowlist
 - 2023-10-16: clean up unused imports
+- 2023-10-19: optimize tokenURI loop
