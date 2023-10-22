@@ -8,3 +8,4 @@
 - 2023-10-20: fix nonce handling in mint
 - 2023-10-22: clean up unused imports
 - 2023-10-22: update README with setup instructions
+- 2023-10-22: update license headers
