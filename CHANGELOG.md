@@ -10,3 +10,4 @@
 - 2023-10-22: update README with setup instructions
 - 2023-10-22: update license headers
 - 2023-10-26: add metadata generation script
+- 2023-10-27: fix royalty calculation
