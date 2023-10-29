@@ -13,3 +13,4 @@
 - 2023-10-27: fix royalty calculation
 - 2023-10-27: improve error handling in deploy script
 - 2023-10-27: improve error handling in deploy script
+- 2023-10-29: fix royalty calculation
