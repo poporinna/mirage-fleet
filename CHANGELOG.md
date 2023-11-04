@@ -15,3 +15,4 @@
 - 2023-10-27: improve error handling in deploy script
 - 2023-10-29: fix royalty calculation
 - 2023-10-31: add security notes
+- 2023-11-04: add events for tracking
