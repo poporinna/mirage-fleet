@@ -16,3 +16,4 @@
 - 2023-10-29: fix royalty calculation
 - 2023-10-31: add security notes
 - 2023-11-04: add events for tracking
+- 2023-11-04: wire up wallet connect
