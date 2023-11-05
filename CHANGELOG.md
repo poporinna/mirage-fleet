@@ -18,3 +18,4 @@
 - 2023-11-04: add events for tracking
 - 2023-11-04: wire up wallet connect
 - 2023-11-05: fix mint logic edge case
+- 2023-11-05: update contract compiler
