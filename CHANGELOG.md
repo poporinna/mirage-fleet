@@ -19,3 +19,4 @@
 - 2023-11-04: wire up wallet connect
 - 2023-11-05: fix mint logic edge case
 - 2023-11-05: update contract compiler
+- 2023-11-07: reduce contract size
