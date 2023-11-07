@@ -21,3 +21,4 @@
 - 2023-11-05: update contract compiler
 - 2023-11-07: reduce contract size
 - 2023-11-07: add CI workflow
+- 2023-11-07: add initial project scaffold
