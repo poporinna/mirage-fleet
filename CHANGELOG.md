@@ -22,3 +22,4 @@
 - 2023-11-07: reduce contract size
 - 2023-11-07: add CI workflow
 - 2023-11-07: add initial project scaffold
+- 2023-11-08: fix mint logic edge case
