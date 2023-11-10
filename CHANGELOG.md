@@ -24,3 +24,4 @@
 - 2023-11-07: add initial project scaffold
 - 2023-11-08: fix mint logic edge case
 - 2023-11-08: configure hardhat network
+- 2023-11-10: add frontend skeleton
