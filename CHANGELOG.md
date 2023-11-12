@@ -27,3 +27,4 @@
 - 2023-11-10: add frontend skeleton
 - 2023-11-12: tweak gas limits in config
 - 2023-11-12: reduce contract size
+- 2023-11-12: fix mint logic edge case
