@@ -28,3 +28,4 @@
 - 2023-11-12: tweak gas limits in config
 - 2023-11-12: reduce contract size
 - 2023-11-12: fix mint logic edge case
+- 2023-11-13: add tests for the allowlist
