@@ -30,3 +30,4 @@
 - 2023-11-12: fix mint logic edge case
 - 2023-11-13: add tests for the allowlist
 - 2023-11-13: add security notes
+- 2023-11-17: add metadata generation script
