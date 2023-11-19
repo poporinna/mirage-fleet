@@ -33,3 +33,4 @@
 - 2023-11-17: add metadata generation script
 - 2023-11-18: update README with setup instructions
 - 2023-11-18: add .env.example
+- 2023-11-19: add events for tracking
