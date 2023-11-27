@@ -35,3 +35,4 @@
 - 2023-11-18: add .env.example
 - 2023-11-19: add events for tracking
 - 2023-11-19: add metadata generation script
+- 2023-11-27: wire up wallet connect
