@@ -39,3 +39,4 @@
 - 2023-11-27: add .env.example
 - 2023-11-28: wire up wallet connect
 - 2023-11-28: refactor contract for gas efficiency
+- 2023-11-29: fix nonce handling in mint
