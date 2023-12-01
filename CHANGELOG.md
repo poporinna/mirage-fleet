@@ -41,3 +41,4 @@
 - 2023-11-28: refactor contract for gas efficiency
 - 2023-11-29: fix nonce handling in mint
 - 2023-11-29: refactor contract for gas efficiency
+- 2023-12-01: wire up wallet connect
