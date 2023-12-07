@@ -44,3 +44,4 @@
 - 2023-12-01: wire up wallet connect
 - 2023-12-07: fix nonce handling in mint
 - 2023-12-07: add frontend skeleton
+- 2023-12-07: add tests for the allowlist
