@@ -48,3 +48,4 @@
 - 2023-12-08: fix royalty calculation
 - 2023-12-09: update README with setup instructions
 - 2023-12-09: style landing page
+- 2023-12-09: fix mint logic edge case
