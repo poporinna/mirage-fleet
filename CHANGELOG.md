@@ -47,3 +47,4 @@
 - 2023-12-07: add tests for the allowlist
 - 2023-12-08: fix royalty calculation
 - 2023-12-09: update README with setup instructions
+- 2023-12-09: style landing page
