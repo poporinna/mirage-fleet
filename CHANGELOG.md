@@ -49,3 +49,4 @@
 - 2023-12-09: update README with setup instructions
 - 2023-12-09: style landing page
 - 2023-12-09: fix mint logic edge case
+- 2023-12-10: update README with setup instructions
