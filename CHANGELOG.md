@@ -51,3 +51,4 @@
 - 2023-12-09: fix mint logic edge case
 - 2023-12-10: update README with setup instructions
 - 2023-12-10: add pinata upload helper
+- 2023-12-10: wire up wallet connect
