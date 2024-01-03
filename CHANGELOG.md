@@ -52,3 +52,4 @@
 - 2023-12-10: update README with setup instructions
 - 2023-12-10: add pinata upload helper
 - 2023-12-10: wire up wallet connect
+- 2024-01-03: add pinata upload helper
