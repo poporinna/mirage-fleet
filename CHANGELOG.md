@@ -54,3 +54,4 @@
 - 2023-12-10: wire up wallet connect
 - 2024-01-03: add pinata upload helper
 - 2024-01-07: update contract compiler
+- 2024-01-07: configure hardhat network
