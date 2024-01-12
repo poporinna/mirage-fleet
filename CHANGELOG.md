@@ -56,3 +56,4 @@
 - 2024-01-07: update contract compiler
 - 2024-01-07: configure hardhat network
 - 2024-01-12: add collection config
+- 2024-01-12: tweak gas limits in config
